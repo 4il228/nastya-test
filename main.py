@@ -1,1 +1,6 @@
-print('Hello world!')
+from telebot import Bot
+from config import TOKEN
+
+bot = Bot(TOKEN)
+
+...
